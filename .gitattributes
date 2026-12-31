@@ -1,0 +1,3 @@
+# Das Skript läuft in Git Bash und braucht Zeilenenden ohne CR.
+* text=auto eol=lf
+*.png binary
