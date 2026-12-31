@@ -1,0 +1,5 @@
+# Die APKs hängen an den Releases, nicht im Verlauf. Schlüssel und Passwort gehören nie hierher.
+*.apk
+*.keystore
+*.jks
+*passwort*
